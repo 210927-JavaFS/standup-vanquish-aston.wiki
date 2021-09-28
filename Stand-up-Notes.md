@@ -15,3 +15,5 @@ Can Nguyen - Create a header.
 Bryon Connolly - Yesterday completed machine setup as per instructions.  Today, attending class and completing paperwork.
 
 Team - Choose squad leader as Steven. Today will start Java curriculum. 
+
+Alexander - On day 1 we installed all the necessary software/programs for the training period. We went over different methodologies and SCRUM concepts as well. 
