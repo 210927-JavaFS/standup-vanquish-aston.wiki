@@ -9,4 +9,4 @@ Mario - Installed Java 8, GIT, STS. Created gitHub account.
 
 Vincent - Installed necessary software and environments. Next 24 hours will be studying java
 
-Can Nguyen - 
+Can Nguyen - Create a header.
