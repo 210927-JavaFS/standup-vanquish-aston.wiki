@@ -1,4 +1,5 @@
-Week 1:
+# Revature Training.
+## Week 1:
 
 Day1: 
 
@@ -7,3 +8,5 @@ Steven - Signed into .net account and create github with .net account. Installed
 Mario - Installed Java 8, GIT, STS. Created gitHub account. 
 
 Vincent - Installed necessary software and environments. Next 24 hours will be studying java
+
+Can Nguyen - 
