@@ -12,3 +12,5 @@ Vincent - Installed necessary software and environments. Next 24 hours will be s
 Can Nguyen - Create a header.
 
 Bryon Connolly - Yesterday completed machine setup as per instructions.  Today, attending class and completing paperwork.
+
+Team - Choose squad leader as Steven. Today will start Java curriculum. 
