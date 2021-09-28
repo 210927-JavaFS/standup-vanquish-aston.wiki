@@ -1,5 +1,6 @@
 # Revature Training.
-## Week 1:
+## Team Member: Steven Hanley, Alexander Novy, Vincent Caccamo Bryon Connolly, Can Nguyen
+### Week 1:
 
 Day1: 
 
