@@ -20,13 +20,13 @@ Team - Choose squad leader as Steven. Today will start Java curriculum.
 
 ### Day 2. </br>
 
-Alex - yesterday went over git, access modifiers in Java as well as a brief introduction. Today - plan on creating ZOHO account, looking into details, and planning for project 0. Collab with group toward future goals. </br>
+Alex - Yesterday went over git, access modifiers in Java as well as a brief introduction. Today - plan on creating ZOHO account, looking into details, and planning for project 0. Collab with group toward future goals. </br>
 
 Mario - Set up my .net account. Studied java access modifiers and Git commands.  Will continue practicing Git and start planning project 0. </br>
 
 Steve - Learned about kanban and scrumban. Did intro to Java and wrote hello world. Today will continue study according to course syllabus and begin planning for project 0. </br>
 
-Vincent  - learned java basics, signed up for revature.net . Git basics. Today will do the same thing as the rest of the group. </br>
+Vincent  - Learned java basics, signed up for revature.net . Git basics. Today will do the same thing as the rest of the group. </br>
 
 Can - Wrote hello world, played around with commit and git. Set up connect account. Reviewed basic Java. Today plans to play with github more. Review the lecture materials. Will learn Git commands. </br>
 
