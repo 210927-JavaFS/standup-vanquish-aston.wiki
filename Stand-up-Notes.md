@@ -17,3 +17,5 @@ Bryon Connolly - Yesterday completed machine setup as per instructions.  Today, 
 Alexander - Installed all the necessary software/programs for the training period. Went over different methodologies and SCRUM concepts as well.
 
 Team - Choose squad leader as Steven. Today will start Java curriculum. 
+
+### Day 2.
