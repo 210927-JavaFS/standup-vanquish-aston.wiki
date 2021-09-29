@@ -1,8 +1,8 @@
 # Revature Training.
 ## Team Member: Steven Hanley, Alexander Novy, Vincent Caccamo, Bryon Connolly, Can Nguyen, Mario Vidal
-### Week 1:
+## Week 1:
 
-# Day1: 
+### Day1: 
 
 Steven - Signed into .net account and create github with .net account. Installed the software and verified.
 
@@ -18,7 +18,7 @@ Alexander - Installed all the necessary software/programs for the training perio
 
 Team - Choose squad leader as Steven. Today will start Java curriculum. 
 
-# Day 2. </br>
+### Day 2. </br>
 
 Alex - Yesterday went over git, access modifiers in Java as well as a brief introduction. Today - plan on creating ZOHO account, looking into details, and planning for project 0. Collab with group toward future goals. </br>
 
