@@ -32,4 +32,7 @@ Can - Wrote hello world, played around with commit and git. Set up connect accou
 
 Bryon - Completed onboarding paperwork and attended training.  Today will attend training and start looking at, and possibly start, Project 0.
 
+### Day3 </br>
+Steven - Yesterday was unable to attend class due to power outage at home. Today will continue learning Java concepts and ask for clarification on assignment.
+
 
