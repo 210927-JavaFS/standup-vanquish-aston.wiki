@@ -32,14 +32,19 @@ Can - Wrote hello world, played around with commit and git. Set up connect accou
 
 Bryon - Completed onboarding paperwork and attended training.  Today will attend training and start looking at, and possibly start, Project 0.
 
-### Day3 </br>
-Steven - Yesterday was unable to attend class due to power outage at home but brainstormed ideas for Project 0. Today will continue learning Java concepts and ask for clarification on assignment. </br>
-Vincent - Yesterday, Assigned project 0, went over casting, objects, constructors. Entered Phase 1/2 of SDLC. Today will continue working on Project 0. </br>
-Bryon - Yesterday: Training and reviewing Project0.  Today: Training.  Beginning Project0 plans. </br>
-Can - yesterday started Project 0, learned about new concepts and reviewed Kanban. Today - Will start working on Project 0 and will decide on functionailty. </br>
-Alex - In the past 24 hours we went over primitive values, casting, methods, constructors and the fundamental java concepts. We were also given project 0 yesterday, and I began planning Kanban boards as well as looking into the password encryption. Today we will likely continue Java and continue working on project 0. </br>
-Mario - Clone project 0 repository. Set up my Kanban dashboard for project 0. Started adding cards. I will start working on welcome screen and menu options. </br>
+### Day3 
 
+Steven - Yesterday was unable to attend class due to power outage at home but brainstormed ideas for Project 0. Today will continue learning Java concepts and ask for clarification on assignment. 
+
+Vincent - Yesterday, Assigned project 0, went over casting, objects, constructors. Entered Phase 1/2 of SDLC. Today will continue working on Project 0. 
+
+Bryon - Yesterday: Training and reviewing Project0.  Today: Training.  Beginning Project0 plans. 
+
+Can - yesterday started Project 0, learned about new concepts and reviewed Kanban. Today - Will start working on Project 0 and will decide on functionailty. 
+
+Alex - In the past 24 hours we went over primitive values, casting, methods, constructors and the fundamental java concepts. We were also given project 0 yesterday, and I began planning Kanban boards as well as looking into the password encryption. Today we will likely continue Java and continue working on project 0. 
+
+Mario - Clone project 0 repository. Set up my Kanban dashboard for project 0. Started adding cards. I will start working on welcome screen and menu options. 
 
 
 
