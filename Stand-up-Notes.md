@@ -60,6 +60,8 @@ Can - Yesterday I start work on the requirement of my project, the user-case for
 
 Vincent - Learned about Java garbage collection pretty the same as everyone else. Will be pretty much the same today. 
 
+Team discussed setting up a Thurdays 7PM EST for meeting in the Discord chat for our group to bounce things off each other. 
+
 
 
 
