@@ -46,6 +46,25 @@ Alex - In the past 24 hours we went over primitive values, casting, methods, con
 
 Mario - Clone project 0 repository. Set up my Kanban dashboard for project 0. Started adding cards. I will start working on welcome screen and menu options. 
 
+###Day 4
+
+Steven - Went over control flow, scanners, garbage collection, Strings, arrays, throwables, abstract classes and intervals. Prototyped classes for project 0. Today will continue new topics and further work on project 0.
+
+Bryon - Yesterday attended training.  Today attending training and will start working on Project0 users and how the password security is handled.
+
+Alec - Yesterday we went over control flows, strings, method overriding/overloading, how to use scanners, garbage collection, memory in Java, throwables and exceptions. Today we will continue our lectures on Java and I anticipate getting a lot of progress done on project 0, along with review and preparation of QC and quizzes.
+
+Mario - I Chose menu options according to roles and started coding the menus module for project 0.  Will work on the login module today
+
+Can - Yesterday I start work on the requirement of my project, the user-case for each user. Start design what is my Database should have. Review Interface, abstract and how to apply them to my project. Today I will work on my project.
+
+Vincent - Learned about Java garbage collection pretty the same as everyone else. Will be pretty much the same today. 
+
+
+
+
+
+
 
 
 
