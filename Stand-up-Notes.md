@@ -46,7 +46,7 @@ Alex - In the past 24 hours we went over primitive values, casting, methods, con
 
 Mario - Clone project 0 repository. Set up my Kanban dashboard for project 0. Started adding cards. I will start working on welcome screen and menu options. 
 
-###Day 4
+### Day 4
 
 Steven - Went over control flow, scanners, garbage collection, Strings, arrays, throwables, abstract classes and intervals. Prototyped classes for project 0. Today will continue new topics and further work on project 0.
 
