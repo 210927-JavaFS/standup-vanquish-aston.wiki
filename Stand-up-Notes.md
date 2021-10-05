@@ -2,7 +2,7 @@
 ## Team Member: Steven Hanley, Alexander Novy, Vincent Caccamo, Bryon Connolly, Can Nguyen, Mario Vidal
 ## Week 1:
 
-### Day1: 
+### Day 1 
 
 Steven - Signed into .net account and create github with .net account. Installed the software and verified.
 
@@ -18,21 +18,21 @@ Alexander - Installed all the necessary software/programs for the training perio
 
 Team - Choose squad leader as Steven. Today will start Java curriculum. 
 
-### Day 2. </br>
+### Day 2.
 
-Alex - Yesterday went over git, access modifiers in Java as well as a brief introduction. Today - plan on creating ZOHO account, looking into details, and planning for project 0. Collab with group toward future goals. </br>
+Alex - Yesterday went over git, access modifiers in Java as well as a brief introduction. Today - plan on creating ZOHO account, looking into details, and planning for project 0. Collab with group toward future goals.
 
-Mario - Set up my .net account. Studied java access modifiers and Git commands.  Will continue practicing Git and start planning project 0. </br>
+Mario - Set up my .net account. Studied java access modifiers and Git commands.  Will continue practicing Git and start planning project 0.
 
-Steve - Learned about kanban and scrumban. Did intro to Java and wrote hello world. Today will continue study according to course syllabus and begin planning for project 0. </br>
+Steve - Learned about kanban and scrumban. Did intro to Java and wrote hello world. Today will continue study according to course syllabus and begin planning for project 0. 
 
-Vincent  - Learned java basics, signed up for revature.net . Git basics. Today will do the same thing as the rest of the group. </br>
+Vincent  - Learned java basics, signed up for revature.net . Git basics. Today will do the same thing as the rest of the group. 
 
-Can - Wrote hello world, played around with commit and git. Set up connect account. Reviewed basic Java. Today plans to play with github more. Review the lecture materials. Will learn Git commands. </br>
+Can - Wrote hello world, played around with commit and git. Set up connect account. Reviewed basic Java. Today plans to play with github more. Review the lecture materials. Will learn Git commands. 
 
 Bryon - Completed onboarding paperwork and attended training.  Today will attend training and start looking at, and possibly start, Project 0.
 
-### Day3 
+### Day 3 
 
 Steven - Yesterday was unable to attend class due to power outage at home but brainstormed ideas for Project 0. Today will continue learning Java concepts and ask for clarification on assignment. 
 
@@ -62,9 +62,9 @@ Vincent - Learned about Java garbage collection pretty the same as everyone else
 
 Team discussed setting up a Thurdays 7PM EST for meeting in the Discord chat for our group to bounce things off each other. 
 
-##Week 2
+## Week 2:
 
-###Day 2
+### Day 2
 
 Steven - Yesterday completed QC and took first quiz. Learned about logging and testing with JUnit. Prototyped my classes for Project 0.Today will continue learning new concepts and conduct 1 on 1. I will also decide on Kanban cards and begin importing already completed code into final design.
 
