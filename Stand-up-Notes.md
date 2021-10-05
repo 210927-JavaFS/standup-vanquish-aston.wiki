@@ -62,6 +62,26 @@ Vincent - Learned about Java garbage collection pretty the same as everyone else
 
 Team discussed setting up a Thurdays 7PM EST for meeting in the Discord chat for our group to bounce things off each other. 
 
+##Week 2
+
+###Day 2
+
+Steven - Yesterday completed QC and took first quiz. Learned about logging and testing with JUnit. Prototyped my classes for Project 0.Today will continue learning new concepts and conduct 1 on 1. I will also decide on Kanban cards and begin importing already completed code into final design.
+
+Alexander - Yesterday we did our first QC assessment and completed our first quiz. We also went over logging and creating Maven projects. Today we will do one-on-ones and work on our projects. We will also begin learning AWS and all the mechanics behind that. We might also begin learning some basic SQL.
+
+Can - Yesterday I review lecture for QC, interview. And I also worked on project-0 on service-layer and control-layer. Today, I plan on working with the project.
+
+Mario - Coded my menu controller for project 0. Started working in some methods for my Account Service and Account Controller. Coded my Entity classes. Solved two quizzes.
+
+Bryon  - Yesterday first QC assessment and first quiz. Today working on project, adding Logging and some JUnit tests.
+
+Vincent - Yesterday went over JUnit and logging also did QC. Today will conduct one - on -one and work a lot on project 0. 
+
+
+
+
+
 
 
 
