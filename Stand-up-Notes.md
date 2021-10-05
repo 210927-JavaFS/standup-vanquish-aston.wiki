@@ -20,7 +20,7 @@ Team - Choose squad leader as Steven. Today will start Java curriculum.
 
 ### Day 2.
 
-Alex - Yesterday went over git, access modifiers in Java as well as a brief introduction. Today - plan on creating ZOHO account, looking into details, and planning for project 0. Collab with group toward future goals.
+Alexander - Yesterday went over git, access modifiers in Java as well as a brief introduction. Today - plan on creating ZOHO account, looking into details, and planning for project 0. Collab with group toward future goals.
 
 Mario - Set up my .net account. Studied java access modifiers and Git commands.  Will continue practicing Git and start planning project 0.
 
@@ -42,7 +42,7 @@ Bryon - Yesterday: Training and reviewing Project0.  Today: Training.  Beginning
 
 Can - yesterday started Project 0, learned about new concepts and reviewed Kanban. Today - Will start working on Project 0 and will decide on functionailty. 
 
-Alex - In the past 24 hours we went over primitive values, casting, methods, constructors and the fundamental java concepts. We were also given project 0 yesterday, and I began planning Kanban boards as well as looking into the password encryption. Today we will likely continue Java and continue working on project 0. 
+Alexander - In the past 24 hours we went over primitive values, casting, methods, constructors and the fundamental java concepts. We were also given project 0 yesterday, and I began planning Kanban boards as well as looking into the password encryption. Today we will likely continue Java and continue working on project 0. 
 
 Mario - Clone project 0 repository. Set up my Kanban dashboard for project 0. Started adding cards. I will start working on welcome screen and menu options. 
 
@@ -52,7 +52,7 @@ Steven - Went over control flow, scanners, garbage collection, Strings, arrays, 
 
 Bryon - Yesterday attended training.  Today attending training and will start working on Project0 users and how the password security is handled.
 
-Alec - Yesterday we went over control flows, strings, method overriding/overloading, how to use scanners, garbage collection, memory in Java, throwables and exceptions. Today we will continue our lectures on Java and I anticipate getting a lot of progress done on project 0, along with review and preparation of QC and quizzes.
+Alexander - Yesterday we went over control flows, strings, method overriding/overloading, how to use scanners, garbage collection, memory in Java, throwables and exceptions. Today we will continue our lectures on Java and I anticipate getting a lot of progress done on project 0, along with review and preparation of QC and quizzes.
 
 Mario - I Chose menu options according to roles and started coding the menus module for project 0.  Will work on the login module today
 
