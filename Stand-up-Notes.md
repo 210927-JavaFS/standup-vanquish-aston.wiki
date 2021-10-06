@@ -78,6 +78,24 @@ Bryon  - Yesterday first QC assessment and first quiz. Today working on project,
 
 Vincent - Yesterday went over JUnit and logging also did QC. Today will conduct one - on -one and work a lot on project 0. 
 
+### Day 3
+
+Steven - Yesterday completed one-on-one and finalized structure of project 0 and created Kanban Board. Today will learn SQL implementation and brainstorm how it will reflect work on Project 0. 
+
+Bryon - Yesterday, changed my projects design and working on coding.  Today training.
+
+Can - yesterday I started development the controller, and service for the project. Do a research on AWS and Database. Today I plan to work on the project.
+
+Alexander - Yesterday we went over one-on-ones and spent a majority of the day working on the project. We also did our first HackerRank exercise. Today we will begin learning SQL and working with AWS.
+
+Mario - Coded methods for project 0. Controller layer. Methods to handle UI for depositing, withdrawing, transferring funds. Created some Entity classes to handle catalogs (Account type, Account status). Today I will work on methods for applying to a new account. I will start working on the employee role UI.
+
+Vincent - Yesterday: Worked on developing the basic three-layer architecture for project 0 and passing data between them. Today I'm going to be putting together a proper Kanban board to organize future work on project0 and go from there
+
+
+
+
+
 
 
 
