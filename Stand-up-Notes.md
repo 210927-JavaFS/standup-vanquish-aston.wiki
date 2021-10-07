@@ -103,3 +103,5 @@ Can: Yesterday, worked on DAO layer, specially to design database schema. Today:
 Alexander: Yesterday: Created AWS account and started going through SQL syntax (DDL, DML, DCL, DQL, TCL). Today: Popcorn thursday! Continue learning SQL, completing scanner section of project.
 
 Mario: Yesterday: Created controller methods for project0 for a customer to apply to an account. Created user factory to return customer/admin/employee on successful login. Created entity catalogs and services to return types of account and user roles.
+
+Steven: Yesterday went over SQL and completed a lot of work on Project 0 Service layer. Today will continue SQL and start implementing data persistence into project 0
