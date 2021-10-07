@@ -92,19 +92,14 @@ Mario - Coded methods for project 0. Controller layer. Methods to handle UI for 
 
 Vincent - Yesterday: Worked on developing the basic three-layer architecture for project 0 and passing data between them. Today I'm going to be putting together a proper Kanban board to organize future work on project0 and go from there
 
+### Day 4
 
+Vincent: Yesterday: studied making and editing databases in dbeaver. Today: learning to use java to interact with the data base and setting up the kanban board for project0.
 
+Bryon: Yesterday: Learned about databases and using RDS on AWS. Today: More training about databases, possibly adding database functionality to the project.
 
+Can: Yesterday, worked on DAO layer, specially to design database schema. Today: Continue work on DAO layer, controller layer, and service layer; use dbeaver to create table for database.
 
+Alexander: Yesterday: Created AWS account and started going through SQL syntax (DDL, DML, DCL, DQL, TCL). Today: Popcorn thursday! Continue learning SQL, completing scanner section of project.
 
-
-
-
-
-
-
-
-
-
-
-
+Mario: Yesterday: Created controller methods for project0 for a customer to apply to an account. Created user factory to return customer/admin/employee on successful login. Created entity catalogs and services to return types of account and user roles.
