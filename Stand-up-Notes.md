@@ -118,3 +118,6 @@ Alexander - Yesterday we continued to learn SQL and different commands/syntax. T
 
 Mario - Created Employee controller, admin controller, implemented methods to handle user interaction for those roles. Started creating my database tables according to my model classes in my project. Today I hope to connect my project to the DB using JDBC finally.
 
+Vincent - yesterday finished learning sql and started designing database for project. today jdbc, setting up the actual database, and hopefully connecting it to the project
+
+
