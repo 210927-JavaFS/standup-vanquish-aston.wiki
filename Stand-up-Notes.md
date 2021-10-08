@@ -105,3 +105,16 @@ Alexander: Yesterday: Created AWS account and started going through SQL syntax (
 Mario: Yesterday: Created controller methods for project0 for a customer to apply to an account. Created user factory to return customer/admin/employee on successful login. Created entity catalogs and services to return types of account and user roles.
 
 Steven: Yesterday went over SQL and completed a lot of work on Project 0 Service layer. Today will continue SQL and start implementing data persistence into project 0
+
+### Day 5
+
+Steven - created DB tables for project and began writing test classes. Today will learn integration of the DB into project 0
+
+Bryon - Yesterday learning about SQL in training.  Today more training including JDBC.
+
+Can - yesterday I created my database and the relationship between tables for the project. Today I will continue to work on DAO layer, and learn JDBC.
+
+Alexander - Yesterday we continued to learn SQL and different commands/syntax. Today we will continue SQL and I will work on the design pattern of my project(DAO) by creating "public interface EmployeeDAO" and try to figure out how to implement the database portion of the logic.
+
+Mario - Created Employee controller, admin controller, implemented methods to handle user interaction for those roles. Started creating my database tables according to my model classes in my project. Today I hope to connect my project to the DB using JDBC finally.
+
