@@ -120,4 +120,19 @@ Mario - Created Employee controller, admin controller, implemented methods to ha
 
 Vincent - yesterday finished learning sql and started designing database for project. today jdbc, setting up the actual database, and hopefully connecting it to the project
 
+## Week 3:
+
+### Day 1 
+
+Steven debugged Project 0 services today, take quiz/1-on-1 and add better logging then testing input verification. 
+
+Mario - Connected my project0 to the postgres database. Implemented java simple encryption to handle passwords. Added interfaces to DAO for account, user, employee, customer. Implemented DAO classes for those Objects. Today I will continue working on employee and admin features for project 0.
+
+Can - yesterday, I worked on the project, specially DAO layer and Controller layer, I did some re-design the project to make it simple. Today I plan to write some test for the project.
+
+Vincent - having trouble connecting my database to my project properly. today will be spent fixing that
+
+Alexander - We went over JDBC and the connection portion of java with sql. Began creating tables for project, still figuring out logic implementation. Referring back to recordings for clarity. Today we will do one on ones.
+
+
 
