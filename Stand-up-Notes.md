@@ -137,4 +137,14 @@ Alexander - We went over JDBC and the connection portion of java with sql. Began
 ### Day 2
 
 Steven - Yesterday I worked on the controllers for the customer and bank employee users with success. Located issues with account transfer persistency. Will look into that service today. Look into solidifying services for Bean implementation.
+ 
+Alexander - Yesterday we went over one-on-ones and did the hackerrank. We also took a quiz and will go over that today.
+
+Vincent - yesterday: 1-on-1s, quiz review, got my database connected to my project0. today building out the project0 functionality if there's time
+
+Mario - Finished working on transfer funds module for project 0. Created stored procedure in database to handle that transaction. Finished working on Employee and Admin features. Today I will work on Register a new account controller method, service, and DAO. I will start writing unit tests.
+
+Can - yesterday, I worked on my bank account database and prepared some query that I will need for the project. Also work on some method in controller, service and DAO layer. Today I will continue work on the project and study HTML.
+
+Bryon - yesterday, quiz and 1-on-1.  working on project database functionality. Today, fix problems with project database functionality
 
