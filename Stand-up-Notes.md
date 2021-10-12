@@ -134,5 +134,7 @@ Vincent - having trouble connecting my database to my project properly. today wi
 
 Alexander - We went over JDBC and the connection portion of java with sql. Began creating tables for project, still figuring out logic implementation. Referring back to recordings for clarity. Today we will do one on ones.
 
+### Day 2
 
+Steven - Yesterday I worked on the controllers for the customer and bank employee users with success. Located issues with account transfer persistency. Will look into that service today. Look into solidifying services for Bean implementation.
 
