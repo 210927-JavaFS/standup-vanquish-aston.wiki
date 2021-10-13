@@ -148,3 +148,7 @@ Can - yesterday, I worked on my bank account database and prepared some query th
 
 Bryon - yesterday, quiz and 1-on-1.  working on project database functionality. Today, fix problems with project database functionality
 
+### Day 3
+
+
+Steven - yesterday reworked accounts storage and DAO to resolve service class bug. Today will actually make admin menus and add input validation.
