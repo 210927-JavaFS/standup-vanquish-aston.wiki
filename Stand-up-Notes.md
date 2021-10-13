@@ -150,5 +150,14 @@ Bryon - yesterday, quiz and 1-on-1.  working on project database functionality. 
 
 ### Day 3
 
-
 Steven - yesterday reworked accounts storage and DAO to resolve service class bug. Today will actually make admin menus and add input validation.
+
+Mario - Finished working on functionality to register a new user. Tested functionality of the whole application. Started writing Junit test methods. Today I will finish writing unit tests and I will add persistent logs to the whole application.
+
+Vincent - yesterday we went over HTML and CSS, added user registration to my project while building it out. Today working on logging in and accounts
+
+Bryon - Yesterday, training and got logging in and password encryption working/fixed on my project.  Today, training and continuing on project.
+
+Can - yesterday I learning HTML, CSS, JV. I continue worked on the project. Specially, I finished the Menu Controller and kept implement DAO layer. Today, I plan to finish DAO player and start to test some method.
+
+
