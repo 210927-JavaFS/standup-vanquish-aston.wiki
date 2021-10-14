@@ -160,4 +160,14 @@ Bryon - Yesterday, training and got logging in and password encryption working/f
 
 Can - yesterday I learning HTML, CSS, JV. I continue worked on the project. Specially, I finished the Menu Controller and kept implement DAO layer. Today, I plan to finish DAO player and start to test some method.
 
+### Day 4
 
+Steven- Yesterday finished all logic and started learning JS. Today will add logs and input validation beans.
+
+Vincent - yesterday besides the HTML we went over, I implemented the ability for users to view/apply for their accounts and withdraw/deposit/transfer funds. today adding employee and admin functionality
+
+Bryon - yesterday, fixed more problems in my project, including a problem with logging in.  Today, finishing everything not done on my project....
+
+Can - yesterday, I review Java Script and worked on the project. Specially, I redesign my menu controller, and work on method for employee and admin. Today, I plan to work on the project to complete all the method.
+
+Mario - Added Logback functionality to the whole project. Covered the Junit tests for account controller. Reviewed overall validation. Today I will conclude unit tests and practice my presentation.
