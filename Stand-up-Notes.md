@@ -171,3 +171,17 @@ Bryon - yesterday, fixed more problems in my project, including a problem with l
 Can - yesterday, I review Java Script and worked on the project. Specially, I redesign my menu controller, and work on method for employee and admin. Today, I plan to work on the project to complete all the method.
 
 Mario - Added Logback functionality to the whole project. Covered the Junit tests for account controller. Reviewed overall validation. Today I will conclude unit tests and practice my presentation.
+
+### Day 5
+
+Well all agree that a code freeze should be implemented to ensure time for demonstration prep.
+
+Steven - More planning expanding on the kanban cards into an SRS. Implement earlier JUnit. I will utilized custom exceptions more as they were helpful with input validation.
+
+Vincent - Less Lasez Faire planning/design . Wants to implement the Kanban board better for his next project. Was pleased with his program's presentation/UI.
+
+Can - Thinks he spent too much time on menu design/implementation planning whether methods should be on control or service layer. Keeping things simple with his DAOs helped resolve logic issues. Would have like more time to implement the Kanban. 
+
+Bryon - Less ambition would help keep focus on important features. Starting earlier and do more planning. Learning the 3 layer architecture was helpful.
+
+Mario - Needs to practice the presentation more for his next project. Time management was a huge hurdle for him. Understands why we implement OOP and 3-layer architecture. Thinks Kanban would have probably helped but he couldn't find the time to properly implement it. Trying to stay ahead of the due date took a lot of pressure off towards the end.
