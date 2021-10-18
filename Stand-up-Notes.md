@@ -191,3 +191,12 @@ Mario - Needs to practice the presentation more for his next project. Time manag
 ### Day 1
 
 Steven - Built tables for project 1 and started working over how to implement already written code from p0 into p1. Today will conduct QC code challenge and continue learning new material. 
+
+Bryon - Friday, project presentations and training.  Today, training and starting general planning for the new project
+
+Can - Yesterday, I review all  the lecture for last week, and study for the QC. Today I plan to start work on design the project.
+
+Mario - Created database for project 1 and studied for QC. Today I will work on Login UI for project 1.
+
+Vincent - Over the weekend, reviewed the material for the previous week (JavaScript mostly). haven't started the project yet
+
