@@ -185,3 +185,9 @@ Can - Thinks he spent too much time on menu design/implementation planning wheth
 Bryon - Less ambition would help keep focus on important features. Starting earlier and do more planning. Learning the 3 layer architecture was helpful.
 
 Mario - Needs to practice the presentation more for his next project. Time management was a huge hurdle for him. Understands why we implement OOP and 3-layer architecture. Thinks Kanban would have probably helped but he couldn't find the time to properly implement it. Trying to stay ahead of the due date took a lot of pressure off towards the end.
+
+## Week 4
+
+### Day 1
+
+Steven - Built tables for project 1 and started working over how to implement already written code from p0 into p1. Today will conduct QC code challenge and continue learning new material. 
