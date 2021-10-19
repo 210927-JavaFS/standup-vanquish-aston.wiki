@@ -200,3 +200,17 @@ Mario - Created database for project 1 and studied for QC. Today I will work on 
 
 Vincent - Over the weekend, reviewed the material for the previous week (JavaScript mostly). haven't started the project yet
 
+### Day 2
+
+Steven - I worked on my DAO, did coding challenge, and one-on-ones yesterday. Today intend to complete service layer and start working on webserver.
+
+Can - Yesterday, I review all the lecture last week, and start to work on the database, and start do design how is the UI look like for Project 1. To day I plan to keep review lecture and work on project 1.
+
+Vincent - Yesterday I reviewed JavaScript/css and put the first cards on my Kanban board
+
+Bryon - Yesterday, training, one on one's, quiz. today, more training.
+
+Mario - Created the Login UI for project 1. Today I will continue working in the UI layer.
+
+
+
