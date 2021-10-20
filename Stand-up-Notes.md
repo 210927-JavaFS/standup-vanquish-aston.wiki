@@ -212,5 +212,18 @@ Bryon - Yesterday, training, one on one's, quiz. today, more training.
 
 Mario - Created the Login UI for project 1. Today I will continue working in the UI layer.
 
+### Day 3
+
+Steven - Learned hibernate and started planning new backend design around those concepts. Today will learn new things to rework in the plan.
+
+Mario - -Continued working on UI and started setting up Hibernate for project 1. Today I will work on completing my Entity models with Hibernate annotations.
+
+Can - Yesterday I study Hibernate and play around its functionality. Today I plan to continue work on the project specially a DAO layer.
+
+Bryon - Yesterday, training. Today, starting my project. And gonna start a new Kanban board too.
+
+
+
+
 
 
