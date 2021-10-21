@@ -222,6 +222,20 @@ Can - Yesterday I study Hibernate and play around its functionality. Today I pla
 
 Bryon - Yesterday, training. Today, starting my project. And gonna start a new Kanban board too.
 
+Vincent - Did training but no work on P1. Continue training.
+
+### Day4 
+
+Steven - Yesterday, built/debugged first full stack and prototyped p1. Today update Kanban and rework DOAs and service layer.
+
+Mario - Created entities with Hibernate Annotations. Tables and relationships were created successfully. I will work on User and Reimbursement DAOs today.
+
+Can - Yesterday, I studied Hibernate and practice coding Full Stack. I also work on the project on UI and a DAO layer. Today I plan to continue working on the project.
+
+Vincent - Yesterday, studied connecting front-end pages to Java servers with Hibernate. haven't had time to work on the project
+
+
+
 
 
 
