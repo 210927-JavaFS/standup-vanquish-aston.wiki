@@ -234,6 +234,20 @@ Can - Yesterday, I studied Hibernate and practice coding Full Stack. I also work
 
 Vincent - Yesterday, studied connecting front-end pages to Java servers with Hibernate. haven't had time to work on the project
 
+### Day 5 
+
+Steven - Went over designs but wrote no code. This weekend, I intend to write the doas, service, and control layers. Will work on front end and script the next week.
+
+Mario - Started working on DAOs for user and reimbursement classes and Testing sessions for project 1. Today I will code my controllers and Handlers methods.
+
+Can - Yesterday I review and practice login controller. I also fix some relationship between table, keep working on UI and DAO. Today I plan to work on the project more.
+
+Bryon -  I haven't been feeling well this week and haven't got much of anything done.  Tomorrow I'm going to the local library and hopefully working a full day from there if it is feasible... i.e. doable and better in terms of focus and staying on task.
+
+Vincent - I also haven't gotten anything done. planning on getting project work done over the weekend
+
+
+
 
 
 
