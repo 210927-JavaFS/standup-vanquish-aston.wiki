@@ -246,6 +246,17 @@ Bryon -  I haven't been feeling well this week and haven't got much of anything 
 
 Vincent - I also haven't gotten anything done. planning on getting project work done over the weekend
 
+## Week 5
+
+### Day 1
+
+Steven - Stomach bug put me out of commission for the weekend so I will begin coding tonight.
+
+Mario - Created first methods for Reimbursement DAOs, Service and Controller layers. Tested them with postman. Added full login functionality with session. Today I will work on the UI.
+
+Can - Yesterday, I review lecture for QC, specially Henkins and Docker and also work on the project1 and fix some relationship about my DB. Today I plan to keep study and working on the project 1.
+
+
 
 
 
