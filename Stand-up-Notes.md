@@ -256,6 +256,8 @@ Mario - Created first methods for Reimbursement DAOs, Service and Controller lay
 
 Can - Yesterday, I review lecture for QC, specially Henkins and Docker and also work on the project1 and fix some relationship about my DB. Today I plan to keep study and working on the project 1.
 
+Bryo - I was sick and slept all weekend but woke up early and did some studying.
+
 
 
 
