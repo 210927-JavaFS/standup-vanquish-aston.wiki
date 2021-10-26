@@ -256,7 +256,17 @@ Mario - Created first methods for Reimbursement DAOs, Service and Controller lay
 
 Can - Yesterday, I review lecture for QC, specially Henkins and Docker and also work on the project1 and fix some relationship about my DB. Today I plan to keep study and working on the project 1.
 
-Bryo - I was sick and slept all weekend but woke up early and did some studying.
+Bryon - I was sick and slept all weekend but woke up early and did some studying.
+
+### Day 2
+
+Steven - Did QC and one-on-ones yesterday. They went alright. On paper blueprinted webserver handlers and what paths they will be started coding out DOAs and utilities. Today will continue coding and hopefully be able to get the bulk of the backend stuff done.
+
+Bryon - Yesterday: quiz, one-on-one, and assessment. Today: training and beginning (quite late) my project 1 setup...likely starting with the database.
+
+Can - yesterday, I study and prepare for QC and 1 on 1. I also work a little bit on project1 to make sure it work as last save-point. Today I will focus to work on the project and study new material lecture.
+
+Mario - Added functionality to add a new reimbursement case for project 1 server side. Tested it with postman. Today I will work on the UI side.
 
 
 
