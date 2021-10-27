@@ -268,6 +268,20 @@ Can - yesterday, I study and prepare for QC and 1 on 1. I also work a little bit
 
 Mario - Added functionality to add a new reimbursement case for project 1 server side. Tested it with postman. Today I will work on the UI side.
 
+### Day 3
+
+Steven - Was able to get much backend work and front end form for submitting new reimbursements working. Today will work on a DTO for easier DB updates on BE and create a new html page for approving and possibly viewing requests.
+
+Mario - Wasn't able to get any work done for P1 yesterday, today Today I will complete the functionality to add a new reimbursement case for project 1.
+
+Can - yesterday I study Angular, NodeJs. I also work on the project specially about the frontend.. Today, I will keep working on the project and learning new material from the lecture.
+
+Bryon - Yesterday, working on removing distractions from my machine as well as physical workspace (I am prone to following tangents lately and am trying procedures to keep on task.)  Today, working on project while studying the parts of the curriculum I don't understand.
+
+Vincent  - yesterday I studied Angular. Today I will be finishing the database structure for my project
+
+
+
 
 
 
