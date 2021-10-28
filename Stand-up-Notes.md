@@ -288,6 +288,12 @@ Mario - Added UI to add a new Reimbursement case for project 1. Modified control
 
 Can - Yesterday, I kept practice on Angular and solved some bug. I also work on the project frontend specially basic login and main page. Today I plan to study more about Angular and try to finish the basic sprint for my project.
 
+Bryon - Yesterday: no project progress.  Today: same but Friday and the weekend are reserved for it.
+
+Vincent - yesterday I built out more of the database and practiced Angular. Today, I'd like to work on the front end for the app
+
+
+
 
 
 
