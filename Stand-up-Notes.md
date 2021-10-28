@@ -280,6 +280,16 @@ Bryon - Yesterday, working on removing distractions from my machine as well as p
 
 Vincent  - yesterday I studied Angular. Today I will be finishing the database structure for my project
 
+### Day 4
+
+Steven - view all and view all open done. Today get view by User complete and setup basic login method for User object data session storage.
+
+Mario - Added UI to add a new Reimbursement case for project 1. Modified controller to user a reimbursement DTO and load proxies for related entities. Today I will work on approve or deny a reimbursement case.
+
+Can - Yesterday, I kept practice on Angular and solved some bug. I also work on the project frontend specially basic login and main page. Today I plan to study more about Angular and try to finish the basic sprint for my project.
+
+
+
 
 
 
