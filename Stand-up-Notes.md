@@ -292,6 +292,19 @@ Bryon - Yesterday: no project progress.  Today: same but Friday and the weekend 
 
 Vincent - yesterday I built out more of the database and practiced Angular. Today, I'd like to work on the front end for the app
 
+## Week 5
+
+### Day 1
+
+Bryon - Wasn't able to finish everything over the weekend. Will figure out what he's doing after standup today.
+
+Steven - finished project. Wasn't able to meet stretch goals but may end up porting to angular for S&G
+
+Mario - finished project 1 and studied for angular quiz. Today will showcase
+
+Vincent - finished project 1, today will present. That is all.
+
+Can - Finished project 1. Had issues with Tables but was able to resolve.
 
 
 
