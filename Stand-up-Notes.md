@@ -292,7 +292,7 @@ Bryon - Yesterday: no project progress.  Today: same but Friday and the weekend 
 
 Vincent - yesterday I built out more of the database and practiced Angular. Today, I'd like to work on the front end for the app
 
-## Week 5
+## Week 6
 
 ### Day 1
 
