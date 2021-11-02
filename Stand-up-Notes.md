@@ -306,6 +306,24 @@ Vincent - finished project 1, today will present. That is all.
 
 Can - Finished project 1. Had issues with Tables but was able to resolve.
 
+### Day 2
+
+Steven - Caught up on sleep. Looked into ECS deploy. Tonight will attempt to host on EC2
+
+Can - yesterday, I fix all the bug of my project, and finish the Junit test. Today I plan to study and practice Angular and prepare for the presentation.
+
+Bryon - Yesterday and today, working on and finishing project.
+
+Mario - Tried to install my project 1 BackEnd on ec2. Still having some security issues. Will keep trying to make it
+
+Vincent - Yesterday was just bug testing and refactoring. Today I think I'll be studying angular since I apparently need to
+
+
+
+
+
+
+
 
 
 
