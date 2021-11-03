@@ -318,6 +318,20 @@ Mario - Tried to install my project 1 BackEnd on ec2. Still having some security
 
 Vincent - Yesterday was just bug testing and refactoring. Today I think I'll be studying angular since I apparently need to
 
+### Day 3
+
+Mario - Installed project 1 on ec2. Adapted it so it can run properly. Today will showcase the project.
+
+Vincent - yesterday I cleaned up my project UI and added timestamps to the reimbursements (whoops)
+
+Bryon - Yesterday, worked on Project1.  A lot done but not complete, stuck on some DB issues.
+
+Can - yesterday, I wrap up everything for the project. Try to translate the project into Angular, but I don't have enough time to finish. Today I will have a presentation for the project.
+
+Steven - Cleaned up some code and helped others debug. Today will present and hopefuly get an Idea of what project 2 entails?
+
+
+
 
 
 
