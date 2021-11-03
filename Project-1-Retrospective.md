@@ -9,4 +9,6 @@ Can - Learned about mapping objects instead of fields with hibernate. Biggest bl
 Steven - Enjoyed working with hibernate. Biggest blockers were in js and login session storage.
 
 
+We decided on talking a 1/2 hour after work and coming back to breakout rooms to work on p2 once assigned. 
+
 
