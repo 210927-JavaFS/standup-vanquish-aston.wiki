@@ -328,7 +328,22 @@ Bryon - Yesterday, worked on Project1.  A lot done but not complete, stuck on so
 
 Can - yesterday, I wrap up everything for the project. Try to translate the project into Angular, but I don't have enough time to finish. Today I will have a presentation for the project.
 
-Steven - Cleaned up some code and helped others debug. Today will present and hopefuly get an Idea of what project 2 entails?
+Steven - Cleaned up some code and helped others debug. Today will present and hopefully get an Idea of what project 2 entails?
+
+### Day 4
+
+Steven - Yesterday did presentation and QC. Today will learn about project 2.
+
+Rhon - Would like to have weekly study sessions, the idea was pretty well received. Studied the Angular concepts from the Curriculum for Monday and Tuesday.
+
+Vincent - yesterday we did presentations and qc, today I'll go back and study angular better.
+
+Can - yesterday I did presentations and QC. Today I will study spring and practice it.
+
+Mario - Did presentation and QC yesterday. Today will continue to study.
+
+
+
 
 
 
